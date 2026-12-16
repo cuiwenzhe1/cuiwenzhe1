@@ -24,7 +24,7 @@
 <img align="right" width="24%" src="./assets/desk.gif" alt="三花猫敲键盘 · A calico cat typing">
 
 - <img src="./assets/about/explore.svg" width="17" align="absmiddle" alt=""> **Currently exploring** ·&nbsp;正&#8288;在&#8288;探&#8288;索　Web Security / AI-assisted Learning
-- <img src="./assets/about/code.svg" width="17" align="absmiddle" alt=""> **Currently building** ·&nbsp;正&#8288;在&#8288;开&#8288;发　Freenotes&nbsp;Reader / [HotO2](https://cuiiii.com/projects/hoto2/)
+- <img src="./assets/about/code.svg" width="17" align="absmiddle" alt=""> **Currently building** ·&nbsp;正&#8288;在&#8288;开&#8288;发　FoloMind / [HotO2](https://cuiiii.com/projects/hoto2/)
 - <img src="./assets/about/talk.svg" width="17" align="absmiddle" alt=""> **Ask me about** ·&nbsp;欢&#8288;迎&#8288;交&#8288;流　CTF / Python / [Hexo](https://cuiiii.com/site/about/)
 - <img src="./assets/about/tools.svg" width="17" align="absmiddle" alt=""> **Daily drivers** ·&nbsp;日&#8288;常&#8288;工&#8288;具　Codex / Obsidian / Git
 - <img src="./assets/about/mail.svg" width="17" align="absmiddle" alt=""> **Reach me** ·&nbsp;联&#8288;系&#8288;方&#8288;式　[cuiwenzhe666@163.com](mailto:cuiwenzhe666@163.com)
@@ -38,9 +38,12 @@
 
 ### 最近在折腾　<sub>What I’m working on</sub>
 
-<img align="left" width="54" src="./assets/reader.svg" alt="">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/folomind-dark.svg">
+  <img align="left" width="54" height="54" src="./assets/folomind.svg" alt="">
+</picture>
 
-**Freenotes Reader**　<sub>开发中 · WIP</sub><br>
+**FoloMind · 拾页**　<sub>开发中 · WIP</sub><br>
 「上周画的图在哪页？」我想让 AI 按日期帮我翻手写笔记。<br>
 *I want to ask AI to find last week’s sketches in my handwritten notes.*
 
