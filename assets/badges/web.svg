@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="183" height="26" viewBox="0 0 183 26">
+ <title>Website · cuiiii.com</title>
+ <path fill="#49586b" d="M0 0h183v26H0Z"/>
+ <path fill="#1265ef" d="M90 0h93v26h-93Z"/>
+ <g transform="translate(6 4.5) scale(.7)"><g fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.25"/><ellipse cx="12" cy="12" rx="4.1" ry="9.25"/><path d="M3 12h18M5 6.8q7 2 14 0M5 17.2q7-2 14 0"/></g></g>
+ <g fill="#fff" font-family="Segoe UI,Arial,Microsoft YaHei,sans-serif" font-size="13" text-anchor="middle">
+   <text x="56.5" y="17.6" font-weight="600">Website</text>
+   <text x="136.5" y="17.6" font-weight="600">cuiiii.com</text>
+ </g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="26" viewBox="0 0 144 26">
+ <title>Posts · 文章归档</title>
+ <path fill="#49586b" d="M0 0h144v26H0Z"/>
+ <path fill="#26d7ac" d="M69 0h75v26h-75Z"/>
+ <g transform="translate(6 4.5) scale(.7)"><g fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6C9 3 5 3 2 4v15q5-2 10 1 5-3 10-1V4q-6-2-10 2v14"/><path d="M5 8q2-1 4 .4M5 12q2-1 4 .4m6-4q2-1.4 4-.4m-4 4.4q2-1.4 4-.4"/></g></g>
+ <g fill="#fff" font-family="Segoe UI,Arial,Microsoft YaHei,sans-serif" font-size="13" text-anchor="middle">
+   <text x="46.0" y="17.6" font-weight="600">Posts</text>
+   <text fill="#172839" x="106.5" y="17.6" font-weight="600">文章归档</text>
+ </g>
+</svg>

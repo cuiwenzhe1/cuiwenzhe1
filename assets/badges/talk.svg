@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="167" height="26" viewBox="0 0 167 26">
+ <title>Guestbook · 留言板</title>
+ <path fill="#49586b" d="M0 0h167v26H0Z"/>
+ <path fill="#ffb331" d="M107 0h60v26h-60Z"/>
+ <g transform="translate(6 4.5) scale(.7)"><g fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-9l-6 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z"/><path d="M7.3 10.5h.1m4.6 0h.1m4.6 0h.1" stroke-width="2.6"/></g></g>
+ <g fill="#fff" font-family="Segoe UI,Arial,Microsoft YaHei,sans-serif" font-size="13" text-anchor="middle">
+   <text x="65.0" y="17.6" font-weight="600">Guestbook</text>
+   <text fill="#172839" x="137.0" y="17.6" font-weight="600">留言板</text>
+ </g>
+</svg>

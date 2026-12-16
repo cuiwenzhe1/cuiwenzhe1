@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="134" height="26" viewBox="0 0 134 26">
+ <title>About · 关于我</title>
+ <path fill="#49586b" d="M0 0h134v26H0Z"/>
+ <path fill="#754eea" d="M74 0h60v26h-60Z"/>
+ <g transform="translate(6 4.5) scale(.7)"><g fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7.3" r="4.2"/><path d="M4 21c0-5 3.5-7.3 8-7.3s8 2.3 8 7.3Z"/></g></g>
+ <g fill="#fff" font-family="Segoe UI,Arial,Microsoft YaHei,sans-serif" font-size="13" text-anchor="middle">
+   <text x="48.5" y="17.6" font-weight="600">About</text>
+   <text x="104.0" y="17.6" font-weight="600">关于我</text>
+ </g>
+</svg>
